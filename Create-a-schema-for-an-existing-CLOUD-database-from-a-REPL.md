@@ -11,7 +11,7 @@ Then from a repl:
     [schema-cartographer.core :as cartographer]))
 
 (def region "us-east-1")
-(def system "barrel-perf")
+(def system "your-system")
 
 (def cfg-map {:server-type :ion
               :region region
@@ -20,7 +20,7 @@ Then from a repl:
               :proxy-port 8182})
 
 (def client (d/client cfg-map))
-(def conn (d/connect client {:db-name "barrel-perf-test"})))
+(def conn (d/connect client {:db-name "your-database"})))
 
 
 ;; Arguments to the save-explore-schema-edn
