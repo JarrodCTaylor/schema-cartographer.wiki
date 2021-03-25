@@ -1,0 +1,32 @@
+Include the schema cartographer library and the [client api](https://docs.datomic.com/cloud/client/client-api.html#installing) as a dependencies in your project.
+
+[![Clojars Project](https://img.shields.io/clojars/v/schema-cartographer.svg)](https://clojars.org/schema-cartographer)
+
+Then from a repl:
+
+``` clojure
+(ns your-namespace
+  (:require
+    [datomic.client.api :as d]
+    [schema-cartographer.core :as cartographer]))
+
+(def region "us-east-1")
+(def system "your-system")
+
+(def cfg-map {:server-type :ion
+              :region region
+              :system system ; <stack-name> also called <system-name>
+              :endpoint (str "http://entry." system "." region ".datomic.net:8182/")
+              :proxy-port 8182})
+
+(def client (d/client cfg-map))
+(def conn (d/connect client {:db-name "your-database"})))
+
+
+;; Arguments to the save-schema-edn
+;; 1) `db` 
+;; 2) `path` to save the resulting schema file to
+(cartographer/save-schema-edn db "resources/db-schema.edn")
+```
+
+Progress will be logged to the repl while the utility is running.
