@@ -1,4 +1,4 @@
-Include the schema cartographer library as a dependent senior project. Then connect to a [peer server](https://docs.datomic.com/on-prem/peer/peer-server.html#running) repl.
+Include the schema cartographer library as a dependency in your project. Then connect to a [peer server](https://docs.datomic.com/on-prem/peer/peer-server.html#running) repl.
 
 [![Clojars Project](https://img.shields.io/clojars/v/schema-cartographer.svg)](https://clojars.org/schema-cartographer)
 
