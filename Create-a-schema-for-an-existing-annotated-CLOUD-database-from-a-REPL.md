@@ -1,8 +1,6 @@
-Include the schema cartographer library and the [client api](https://docs.datomic.com/cloud/client/client-api.html#installing) as a dependencies in your project.
+Include the schema cartographer library as a dependent senior project. Then connect to a [peer server](https://docs.datomic.com/on-prem/peer/peer-server.html#running) repl.
 
 [![Clojars Project](https://img.shields.io/clojars/v/schema-cartographer.svg)](https://clojars.org/schema-cartographer)
-
-Then from a repl:
 
 ``` clojure
 (ns your-namespace
