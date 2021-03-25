@@ -1,4 +1,4 @@
-Include the schema cartographer library as a dependency in your project.
+Include the schema cartographer library and the [client api](https://docs.datomic.com/cloud/client/client-api.html#installing) as a dependencies in your project.
 
 [![Clojars Project](https://img.shields.io/clojars/v/schema-cartographer.svg)](https://clojars.org/schema-cartographer)
 
