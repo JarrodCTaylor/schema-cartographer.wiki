@@ -28,3 +28,5 @@ Include the schema cartographer library and the [client api](https://docs.datomi
 ```
 
 Progress will be logged to the repl while the utility is running.
+
+Load the resulting output file in the UI that resides at https://schema-cartographer.com
