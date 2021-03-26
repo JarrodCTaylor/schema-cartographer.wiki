@@ -25,3 +25,5 @@ clojure -M -m schema-cartographer.core -r "us-east-1" \
                                        -e
 ```
 Progress will be logged to the shell while the utility is running.
+
+Load the resulting output file in the UI that resides at https://schema-cartographer.com
