@@ -10,17 +10,13 @@ Then from a repl:
     [datomic.client.api :as d]
     [schema-cartographer.core :as cartographer]))
 
-(def region "us-east-1")
-(def system "your-system")
-
 (def cfg-map {:server-type :ion
-              :region region
-              :system system ; <stack-name> also called <system-name>
+              :region "us-east-1"
+              :system "your-system" ; <stack-name> also called <system-name>
               :endpoint "https://ClientApiGatewayEndpoint.execute-api.us-east-1.amazonaws.com"})
 
 (def client (d/client cfg-map))
 (def conn (d/connect client {:db-name "your-database"})))
-
 
 ;; Arguments to the save-explore-schema-edn
 ;; 1) `db` 
