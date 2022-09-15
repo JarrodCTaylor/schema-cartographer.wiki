@@ -19,7 +19,8 @@ Include the schema cartographer library and the [client api](https://docs.datomi
 ;; Arguments to the save-schema-edn
 ;; 1) `db` 
 ;; 2) `path` to save the resulting schema file to
-(cartographer/save-schema-edn db "resources/db-schema.edn")
+;; 3) `db-type` this should be :cloud
+(cartographer/save-schema-edn db "resources/db-schema.edn" :cloud)
 ```
 
 Progress will be logged to the repl while the utility is running.
