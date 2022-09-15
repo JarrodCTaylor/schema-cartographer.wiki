@@ -27,7 +27,7 @@ Then from a repl:
 ;; 1) `db` 
 ;; 2) `path` to save the resulting schema file to
 ;; 3) `ref-search-limit` This is the number of referenced entities to inspect when creating relationships maps can be `nil` for no limit. If `nil` this could take a LONG time for large databases
-;; 4) db-type this should be :cloud
+;; 4) `db-type` this should be :cloud
 (cartographer/save-explore-schema-edn db "resources/db-schema.edn" 2000000 :cloud)
 ```
 
