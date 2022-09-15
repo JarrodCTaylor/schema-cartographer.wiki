@@ -8,18 +8,13 @@ Include the schema cartographer library and the [client api](https://docs.datomi
     [datomic.client.api :as d]
     [schema-cartographer.core :as cartographer]))
 
-(def region "us-east-1")
-(def system "your-system")
-
 (def cfg-map {:server-type :ion
-              :region region
-              :system system ; <stack-name> also called <system-name>
-              :endpoint (str "http://entry." system "." region ".datomic.net:8182/")
-              :proxy-port 8182})
+              :region "us-east-1"
+              :system "your-system" ; <stack-name> also called <system-name>
+              :endpoint "https://ClientApiGatewayEndpoint.execute-api.us-east-1.amazonaws.com"})
 
 (def client (d/client cfg-map))
 (def conn (d/connect client {:db-name "your-database"})))
-
 
 ;; Arguments to the save-schema-edn
 ;; 1) `db` 
