@@ -16,8 +16,7 @@ Then from a repl:
 (def cfg-map {:server-type :ion
               :region region
               :system system ; <stack-name> also called <system-name>
-              :endpoint (str "http://entry." system "." region ".datomic.net:8182/")
-              :proxy-port 8182})
+              :endpoint "https://ClientApiGatewayEndpoint.execute-api.us-east-1.amazonaws.com"})
 
 (def client (d/client cfg-map))
 (def conn (d/connect client {:db-name "your-database"})))
